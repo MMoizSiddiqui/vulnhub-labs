@@ -5,6 +5,7 @@ labs done:
 
 2) https://www.vulnhub.com/entry/mr-robot-1,151/
 
+3) https://www.vulnhub.com/entry/wintermute,365/
 
 for any query:
 
